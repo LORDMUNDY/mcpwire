@@ -1,0 +1,47 @@
+{
+  "name": "mcpwire",
+  "version": "1.0.0",
+  "description": "Zero dependency Model Context Protocol server toolkit for Node: tools, resources, prompts, schema validation, progress and cancellation over stdio.",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "coverage": "node --test --experimental-test-coverage --test-coverage-include=\"src/**\" --test-coverage-lines=95 test/*.test.js",
+    "example": "node examples/inspect.js node examples/notes.js",
+    "interop": "node test/sdk/official-client.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "json-rpc",
+    "llm",
+    "ai-tools",
+    "stdio",
+    "zero-dependency"
+  ],
+  "author": "LORD MUNDY (https://github.com/LORDMUNDY)",
+  "license": "MIT",
+  "homepage": "https://github.com/LORDMUNDY/mcpwire#readme",
+  "bugs": {
+    "url": "https://github.com/LORDMUNDY/mcpwire/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LORDMUNDY/mcpwire"
+  }
+}
